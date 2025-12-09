@@ -1,7 +1,7 @@
 "use client";
 
-import React, { useState } from "react";
-import Navbar from "../components/Navbar";
+import  { useState } from "react";
+
 import Hero from "../components/Hero";
 import LettersScroll from "../components/LettersScroll";
 import CmdLoader from "../components/CmdLoader"; // adjust path if needed
