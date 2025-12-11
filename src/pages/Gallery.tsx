@@ -392,11 +392,24 @@ export default function GalleryIntro(): JSX.Element {
   ];
 
   const TITLES = [
-    "Casa Paz",
-    "Hagi’s Oldtown",
-    "Project Three",
-    "Project Four",
-    "Project Five",
+    "DTU-Holding Hands",
+    "First Date",
+    "MCD",
+    "WAffle",
+    "Lego us",
+    "Pretty You",
+    "First Letter",
+    "Awesome u",
+    "awesome us",
+    "strong strong",
+    "Anime kiss",
+    "Real kiss",
+    "omg kiss",
+    "Heart",
+    "YOO",
+    "Againnnn",
+    "Cutesy",
+    "Wonder Women",
   ];
 
   const GALLERY_BG = "/mnt/data/a1dfe23c-c536-468c-bf15-35e5e83a26bd.png";

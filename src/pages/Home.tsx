@@ -3,7 +3,7 @@
 import  { useState } from "react";
 
 import Hero from "../components/Hero";
-import LettersScroll from "../components/LettersScroll";
+
 import CmdLoader from "../components/CmdLoader"; // adjust path if needed
 
 export default function Home() {
@@ -28,7 +28,7 @@ export default function Home() {
         <>
           {/* <Navbar /> */}
           <Hero />
-          <LettersScroll />
+          
         </>
       )}
     </div>
