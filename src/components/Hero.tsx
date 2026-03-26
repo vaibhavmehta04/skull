@@ -101,7 +101,7 @@ const Hero = () => {
             <div className="text-primaryPurple text-2xl mb-3">★★★★★</div>
             <p className="text-white text-lg sm:text-xl font-medium leading-snug">
               HAPPIEST 21ST BIRTHDAY RAYNA ANCHALIA.
-I WISH I WAS THERE TO CELEBRATE THIS WITH YOU BUT I AM NOT.
+SOME PEOPLE AGE, YOU JUST BECOME MORE ICONIC.
 ENJOY YOUR DAY TO THE FULLEST.
             </p>
             <p className="mt-4 text-gray-400 text-sm">– SREYANSH MEHTA</p>
