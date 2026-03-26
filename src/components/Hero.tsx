@@ -28,7 +28,7 @@ const Hero = () => {
       {/* Scrolling Name in Background */}
       <div className="absolute top-[30%] left-0 w-full text-[7rem] sm:text-[11rem] font-extrabold tracking-tight uppercase opacity-10 whitespace-nowrap text-white pointer-events-none z-0">
         <div ref={scrollNameRef} className="inline-block w-full">
-           Mehta Mahi &nbsp; Mehta Mahi &nbsp; Mehta Mahi &nbsp; Mahi Mehta
+           Anchalia Rayna &nbsp; Anchalia Rayna &nbsp; Anchalia Rayna &nbsp; Anchalia Rayna
         </div>
       </div>
 
@@ -36,7 +36,7 @@ const Hero = () => {
         {/* Navbar */}
         <div className="flex justify-between items-center text-sm text-gray-400 uppercase tracking-wide pb-8">
           <div className="flex items-center gap-4">
-  <div className="text-white font-bold text-base">MAHI MEHTA</div>
+  <div className="text-white font-bold text-base">Rayna Anchalia </div>
   <a
     href="/images/resume.pdf"
     download
@@ -59,8 +59,8 @@ const Hero = () => {
           {/* Left: Circular Image */}
 <div className="flex justify-center md:justify-start">
 <img
-  src="/images/pfp6.jpg"
-  alt="Vaibhav Mehta"
+  src="/images/pfp.jpeg"
+  alt="Sreyansh Mehta"
   className="w-[280px] h-[280px] object-cover object-[center_-90px] rounded-full shadow-lg border-4 border-primaryPurple"
 />
 
@@ -69,7 +69,7 @@ const Hero = () => {
           {/* Right: Headings */}
           <div className="flex flex-col gap-4">
             <h1 className="text-4xl sm:text-6xl lg:text-7xl font-extrabold text-right uppercase leading-[1.1]">
-              Introducing <span className="text-primaryPurple">Mahi -</span>
+              Introducing <span className="text-primaryPurple">Rayna -</span>
             </h1>
             <h1 className="text-4xl sm:text-6xl lg:text-6xl font-extrabold uppercase text-left">
               The One And Only
@@ -88,11 +88,11 @@ const Hero = () => {
           {/* Experience */}
           <div className="bg-[#1c1c1c] p-8 rounded-2xl shadow-inner max-w-md">
             <div className="text-5xl sm:text-6xl font-black text-white tracking-tight">
-              19 <span className="text-primaryPurple">YEAR</span>
+              21 <span className="text-primaryPurple">YEAR</span>
               <span className="text-primaryGreen text-4xl align-top pl-1">+</span>
             </div>
             <p className="text-gray-400 text-sm sm:text-base pt-4 leading-relaxed">
-              Mahi is sweet, caring, loving, talented, beautiful, intelligent, funny, and the most amazing person I have ever met. She lights up my world in ways I never thought possible. Every moment with her is a treasure, and I am endlessly grateful to have her by my side.
+              Rayna is sweet, caring, loving, talented, beautiful, intelligent, funny, and the most amazing person I have ever met. She lights up my world in ways I never thought possible. Every moment with her is a treasure, and I am endlessly grateful to have her by my side.
             </p>
           </div>
 
@@ -100,11 +100,11 @@ const Hero = () => {
           <div className="bg-[#121212] p-8 rounded-2xl shadow-inner self-end md:ml-auto">
             <div className="text-primaryPurple text-2xl mb-3">★★★★★</div>
             <p className="text-white text-lg sm:text-xl font-medium leading-snug">
-              HAPPIEST 19TH BIRTHDAY MAHI MEHTA.
-I WISH I WAS THERE TO CELEBRATE THIS WITH YOU BUT I AM NOT, BUT SOMEDAY FOR SURE.
+              HAPPIEST 21ST BIRTHDAY RAYNA ANCHALIA.
+I WISH I WAS THERE TO CELEBRATE THIS WITH YOU BUT I AM NOT.
 ENJOY YOUR DAY TO THE FULLEST.
             </p>
-            <p className="mt-4 text-gray-400 text-sm">– VAIBHAV MEHTA</p>
+            <p className="mt-4 text-gray-400 text-sm">– SREYANSH MEHTA</p>
           </div>
         </div>
       </div>

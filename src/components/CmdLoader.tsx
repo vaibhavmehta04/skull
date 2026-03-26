@@ -98,11 +98,11 @@ type CmdLoaderProps = {
 };
 
 const LINES = [
-  "BOOTING MILES APART GALLERY (1712)...",
-  "Establishing secure long-distance connection... ✅",
+  "BOOTING SMILES AND TEARS GALLERY ...",
+  "Establishing secure connection... ✅",
   "Syncing memories, letters and photographs...",
   "Calibrating heartbeats on both sides of the screen... ",
-  "Happiest Birthday, Mahi! 🎉🎂❤️",
+  "Happiest Birthday, RAYNA! 🎉🎂❤️",
   "Launching experience..."
 ];
 
@@ -165,9 +165,9 @@ export default function CmdLoader({ onDone }: CmdLoaderProps) {
             <span className="h-2 w-2 rounded-full bg-emerald-500" />
           </div>
           <span className="tracking-[0.25em] uppercase">
-            miles-apart-terminal
+            Jain terminal
           </span>
-          <span>vaibhav Mehta</span>
+          <span>Sreyansh Mehta</span>
         </div>
 
         {/* Terminal body */}

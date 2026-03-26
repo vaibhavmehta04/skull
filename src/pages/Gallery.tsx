@@ -369,47 +369,43 @@ export default function GalleryIntro(): JSX.Element {
   const cloneRef = useRef<HTMLDivElement | null>(null);
 
   const GALLERY_IMAGES = [
-    "/images/hand.jpg",
-    "/images/17.jpg",
-    "/images/16.jpg",
-    "/images/11.jpg",
-    "/images/6.jpg",
-    "/images/13.jpg",
-    "/images/8.jpg",
-    "/images/4.jpg",
-    "/images/15.jpg",
-    "/images/2.jpg",
-    "/images/7.jpg",
-    "/images/10.jpg",
-    "/images/14.jpg",
-    "/images/3.jpg",
-    "/images/12.jpg",
-    "/images/9.jpg",
-    "/images/5.jpg",
-    "/images/1.jpg",
+    "/images/15.jpeg",
+    
+    "/images/16.jpeg",
+    "/images/11.jpeg",
+    "/images/6.jpeg",
+    "/images/13.jpeg",
+    "/images/8.jpeg",
+    "/images/4.jpeg",
+    
+    "/images/2.jpeg",
+    "/images/7.jpeg",
+    "/images/10.jpeg",
+    "/images/14.jpeg",
+    "/images/3.jpeg",
+    "/images/12.jpeg",
+    "/images/9.jpeg",
+    
     
 
   ];
 
   const TITLES = [
-    "DTU-Holding Hands",
-    "First Date",
-    "MCD",
-    "WAffle",
-    "Lego us",
+    "First date",
+    "Cute Socks",
+    "Dubaiiii",
+    "Kid Youu",
+    "Dandiya Time",
     "Pretty You",
-    "First Letter",
-    "Awesome u",
-    "awesome us",
-    "strong strong",
-    "Anime kiss",
-    "Real kiss",
-    "omg kiss",
-    "Heart",
-    "YOO",
-    "Againnnn",
-    "Cutesy",
-    "Wonder Women",
+    "Samaaj Time",
+    "Happy Birthday To You",
+    "awesome u",
+    "Traffic Violation",
+    "Nini Time",
+    "Bhai Ka bday",
+    "Chudail",
+    "Chudaill 2.0",
+    
   ];
 
   const GALLERY_BG = "/mnt/data/a1dfe23c-c536-468c-bf15-35e5e83a26bd.png";
@@ -514,7 +510,7 @@ export default function GalleryIntro(): JSX.Element {
             }}
           >
             <video
-              src="/video/v1.mp4"
+              src="/video/v2.mp4"
               autoPlay
               muted
               loop
@@ -531,7 +527,7 @@ export default function GalleryIntro(): JSX.Element {
                 transform: step >= 1 ? "translateY(0)" : "translateY(15px)",
               }}
             >
-              MILES APART GALLERY (1712)
+              SMILES AND TEARS GALLERY
             </p>
 
             <h1
@@ -542,7 +538,7 @@ export default function GalleryIntro(): JSX.Element {
               }}
             >
               Because some HEARTS<br />
-              Stay close, no matter the DISTANCE
+              Stay calm, no matter the STORM
             </h1>
 
             <button
@@ -585,7 +581,7 @@ export default function GalleryIntro(): JSX.Element {
           }}
         >
           <video
-            src="/video/v1.mp4"
+            src="/video/v2.mp4"
             autoPlay
             muted
             loop

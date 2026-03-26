@@ -16,65 +16,65 @@ const SONGS: Song[] = [
   {
     id: 1,
     title: "Dooron Dooron",
-    artist: "Vaibhav Mehta",
+    artist: "Sreyansh Mehta",
     src: "/songs/Dooron Dooron Unplugged Paresh Pahuja 320 Kbps.mp3",
-    image: "/images/door.jpg",
+    image: "/images/5.jpeg",
     duration: "5:32",
   },
   {
     id: 2,
     title: "I GUESS I'M IN LOVE",
-    artist: "vaibhav Mehta",
+    artist: "Sreyansh Mehta",
     src: "/songs/Clinton Kane - I GUESS I'M IN LOVE (Official Video).mp3",
-    image: "/images/3.jpg",
+    image: "/images/6.jpeg",
     duration: "3:29",
   },
   {
     id: 3,
     title: "Everyone Adores You (at least I do)",
-    artist: "Again Vaibhav Mehta",
+    artist: "Again Sreyansh Mehta",
     src: "/songs/Everyone Adores You (at least I do).mp3",
-    image: "/images/pfp2.jpg",
+    image: "/images/7.jpeg",
     duration: "3:23",
   },
   {
     id: 4,
     title: "Can't Take My Eyes Off You",
-    artist: "ig vaibhav Mehta",
+    artist: "ig Sreyansh Mehta",
     src: "/songs/Frankie Valli - Can't Take My Eyes Off You (Official Audio).mp3",
-    image: "/images/4.jpg",
+    image: "/images/8.jpeg",
     duration: "3:22",
   },
     {
     id: 5,
     title: "Intolewd",
-    artist: "for sure Vaibhav Mehta",
+    artist: "for sure Sreyansh Mehta",
     src: "/songs/Intolewd.mp3",
-    image: "/images/5.jpg",
+    image: "/images/9.jpeg",
     duration: "1:20",
   },
     {
     id: 6,
     title: "UNDERSTAND",
-    artist: "lets just say Vaibhav Mehta",
+    artist: "lets just say Sreyansh Mehta",
     src: "/songs/keshi - UNDERSTAND (Visualizer) [6DcUnqZqTvI].mp3",
-    image: "/images/hand.jpg",
+    image: "/images/10.jpeg",
     duration: "2:30",
   },
       {
     id: 7,
     title: "Toothpaste Kisses",
-    artist: "Vaibhav Mehta",
+    artist: "Sreyansh Mehta",
     src: "/songs/The Maccabees - Toothpaste Kisses.mp3",
-    image: "/images/9.jpg",
+    image: "/images/11.jpeg",
     duration: "2:32",
   },
         {
     id: 8,
     title: "Could You Love Me While I Hate Myself",
-    artist: "Again Vaibhav  Mehta",
+    artist: "Again Sreyansh Mehta",
     src: "/songs/zeph - could you love me while i hate myself (LYRIC VIDEO).mp3",
-    image: "/images/17.jpg",
+    image: "/images/12.jpeg",
     duration: "1:00",
   }
 ];
@@ -144,7 +144,7 @@ export default function MusicPage() {
           <div className="w-[88%] h-[55%] bg-white/10 rounded-2xl overflow-hidden shadow-xl">
               <img
     // Keep the exact same image always
-    src="/images/hand.jpg" // ← your static display image
+    src="/images/16.jpeg" // ← your static display image
     alt="Artist"
     className="w-full h-full object-cover"
   />
@@ -227,7 +227,7 @@ export default function MusicPage() {
           </div>
 
           <div className="w-[86%] mt-4 text-white/70 text-sm flex justify-between">
-            <div>Vaibhav • Music Dashboard</div>
+            <div>Sreyansh • Music Dashboard</div>
             <div>© {new Date().getFullYear()}</div>
           </div>
         </div>
